@@ -83,8 +83,8 @@ They have a [GitHub](https://github.com/foxBMS) project, and are on their second
 
 ### Battery Data
 
-https://docs.google.com/spreadsheets/d/10w5yXdQtlQjTTS3BxPP233CiiBScIXecUp2OQuvJ_JI/edit#gid=0
-Explained in [this article](https://medium.com/batterybits/comparison-of-open-datasets-for-lithium-ion-battery-testing-fd0de091ca2).
+A list of multiple open source battery data sets is available.
+[Spreadsheet](https://docs.google.com/spreadsheets/d/10w5yXdQtlQjTTS3BxPP233CiiBScIXecUp2OQuvJ_JI/edit#gid=0)
 
 #### List of Battery Companies Worldwide
 
