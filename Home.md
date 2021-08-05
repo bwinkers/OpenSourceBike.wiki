@@ -81,6 +81,12 @@ They have a [GitHub](https://github.com/foxBMS) project, and are on their second
 
 This is an open source BMS for your home-made electric vehicle, home storage battery or any other battery project! It includes files to help you build and program your own circuit boards. You will need to get the circuit boards made, buy the components and solder them to the boards, then program the chips on the boards.
 
+### DIY BMS
+
+[DIY BMS](https://github.com/stuartpittaway/diyBMSv4)
+
+Version 4 of, Do it yourself battery management system for Lithium ion battery packs/cells.
+
 ### Controller
 
 ### Sensors
