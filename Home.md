@@ -88,4 +88,4 @@ Explained in [this article](https://medium.com/batterybits/comparison-of-open-da
 
 #### List of Battery Companies Worldwide
 
-This [spreadsheet[(https://docs.google.com/spreadsheets/d/1xBWc2I6vwfTw64-yY_c6iHAMXWgGulekNPf5Y5ntNMM/edit#gid=0) is a good resource.
+This [spreadsheet](https://docs.google.com/spreadsheets/d/1xBWc2I6vwfTw64-yY_c6iHAMXWgGulekNPf5Y5ntNMM/edit#gid=0) is a good resource.
