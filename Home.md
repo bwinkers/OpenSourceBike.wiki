@@ -75,6 +75,12 @@ Free bike designs for you or your maker.
 
 They have a [GitHub](https://github.com/foxBMS) project, and are on their second version.
 
+### Low Cost BMS
+
+[Low Cost BMS](https://sourceforge.net/projects/low-cost-bms)
+
+This is an open source BMS for your home-made electric vehicle, home storage battery or any other battery project! It includes files to help you build and program your own circuit boards. You will need to get the circuit boards made, buy the components and solder them to the boards, then program the chips on the boards.
+
 ### Controller
 
 ### Sensors
