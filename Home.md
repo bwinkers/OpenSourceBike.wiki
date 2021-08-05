@@ -27,8 +27,25 @@ I have absolutely no experience with this project, I'm just listing for referenc
 
 The software is available on [GitHub](https://github.com/GoldenCheetah/GoldenCheetah/tree/master/).
 
+### Cellpy - interpret data from cycling cells
 
+[cellpy](https://github.com/jepegit/cellpy)
 
+### PyBaMM - Battery modeling
+
+[PyBaMM](https://www.pybamm.org/)
+
+A bit heady for me but may be of use to others.
+
+### LIONSIMBA - Lithium-ION SIMulation BAttery Toolbox
+
+[LIONSIMBA](https://github.com/lionsimbatoolbox/LIONSIMBA)
+
+A Matlab framework based on a finite volume model suitable for Li-ion battery design, simulation, and control
+
+#### BEEP - Battery Evaluation and Early Prediction
+
+BEEP is a set of tools designed to support Battery Evaluation and Early Prediction of cycle life corresponding to the research of the d3batt program and the Toyota Research Institute.
 
 ## Hardware
 
@@ -48,14 +65,27 @@ This is the Python bike frame project, unrelated to the Python programming langu
 
 Free bike designs for you or your maker.
 
-
-
 ### Wheel Designs
 
 ### BMS
+
+#### foxBMS - The Most Advanced Open Source BMS Platform
+
+[foxBMS](https://foxbms.org/)
+
+They have a [GitHub](https://github.com/foxBMS) project, and are on their second version.
 
 ### Controller
 
 ### Sensors
 
+## Open Source Data
 
+### Battery Data
+
+https://docs.google.com/spreadsheets/d/10w5yXdQtlQjTTS3BxPP233CiiBScIXecUp2OQuvJ_JI/edit#gid=0
+Explained in [this article](https://medium.com/batterybits/comparison-of-open-datasets-for-lithium-ion-battery-testing-fd0de091ca2).
+
+#### List of Battery Companies Worldwide
+
+This [spreadsheet[(https://docs.google.com/spreadsheets/d/1xBWc2I6vwfTw64-yY_c6iHAMXWgGulekNPf5Y5ntNMM/edit#gid=0) is a good resource.
