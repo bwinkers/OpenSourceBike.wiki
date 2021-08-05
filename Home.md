@@ -95,3 +95,7 @@ A list of multiple open source battery data sets is available.
 #### List of Battery Companies Worldwide
 
 This [spreadsheet](https://docs.google.com/spreadsheets/d/1xBWc2I6vwfTw64-yY_c6iHAMXWgGulekNPf5Y5ntNMM/edit#gid=0) is a good resource.
+
+#### Cell Data
+
+[Spreadsheet](https://secondlifestorage.com/index.php?pages/cell-database/)
